@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XxX | تسجيل الدخول</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/portal.css"></head>
+<body><main class="portal-wrap"><header class="portal-head"><div class="brand">Xx<span>X</span> CLAN</div><a href="index.html">العودة للموقع</a></header>
+<section class="panel narrow"><div class="brand">بوابة الأعضاء</div><p class="muted">سجّل الدخول للوصول إلى حسابك. إنشاء الحسابات الجديدة يتطلب تفعيل البريد الإلكتروني.</p>
+<div id="authNotice" class="notice hidden"></div>
+<div id="authForms">
+  <div id="loginForm"><h2>تسجيل الدخول</h2>
+    <label class="field">البريد الإلكتروني<input id="loginEmail" type="email" autocomplete="email" required></label>
+    <label class="field">كلمة المرور<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+    <div class="actions"><button class="btn" id="loginBtn">دخول</button><button class="btn secondary" id="showSignup">إنشاء حساب</button></div>
+  </div>
+  <div id="signupForm" class="hidden"><h2>إنشاء حساب عضو</h2>
+    <label class="field">الاسم الظاهر<input id="signupName" maxlength="40" required></label>
+    <label class="field">البريد الإلكتروني<input id="signupEmail" type="email" autocomplete="email" required></label>
+    <label class="field">كلمة المرور (8 أحرف على الأقل)<input id="signupPassword" type="password" minlength="8" autocomplete="new-password" required></label>
+    <div class="actions"><button class="btn" id="signupBtn">إنشاء الحساب</button><button class="btn secondary" id="showLogin">لدي حساب</button></div>
+  </div>
+</div><div id="loggedIn" class="hidden"><p>أنت مسجل الدخول بالفعل.</p><div class="actions"><a class="btn" href="admin.html">لوحة التحكم</a><button class="btn secondary" id="logoutBtn">تسجيل الخروج</button></div></div>
+</section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="assets/supabase-config.js"></script><script src="assets/auth.js"></script></body></html>
